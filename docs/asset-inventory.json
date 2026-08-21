@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "public/assets/gallery/facade-back-thumb.webp",
+      "bytes": 109414,
+      "sha256": "fe00c20b2beaedb50b6745a28062a18da4535be970d34ec52eac9a742c0d6325"
+    },
+    {
+      "path": "public/assets/gallery/facade-back.webp",
+      "bytes": 512250,
+      "sha256": "c3fe84802276af7560bc4432271183e14d370db7387a08756d1c2542ba647b9b"
+    },
+    {
+      "path": "public/assets/gallery/facade-front-thumb.webp",
+      "bytes": 119260,
+      "sha256": "771762f907293865bd0a7aeee2e6d0e8738b244ea5f0b6f3df14b92b9d8f3212"
+    },
+    {
+      "path": "public/assets/gallery/facade-front.webp",
+      "bytes": 538372,
+      "sha256": "c4952df39a2e537af084c19fc57f41fc432f01150b01f93046a329c40f58bfcc"
+    },
+    {
+      "path": "public/assets/gallery/facade-left-thumb.webp",
+      "bytes": 107260,
+      "sha256": "f4a24168e3c026ee5ce5725a344be1649773899cf1b78095e903fa13708b38b6"
+    },
+    {
+      "path": "public/assets/gallery/facade-left.webp",
+      "bytes": 471446,
+      "sha256": "acb3fb91b59bd1e81ed40ccba9a3061a04b40fb68b90c38a4542818433f85377"
+    },
+    {
+      "path": "public/assets/gallery/facade-right-thumb.webp",
+      "bytes": 98932,
+      "sha256": "e9a6bf763f39b04a1a9fd13100e5ece014e1acd3840f372a09ac44951f3a8f45"
+    },
+    {
+      "path": "public/assets/gallery/facade-right.webp",
+      "bytes": 443896,
+      "sha256": "44dddb5c891507303db6455c68d1f10fceebf21431e543bf0c2ab4e9a7b5c14f"
+    },
+    {
+      "path": "public/assets/gallery/site-top-thumb.webp",
+      "bytes": 93540,
+      "sha256": "eb00ec984414d6c0cea5556200f3f6b2debed00e4c3489fd2e43c220d517b1c2"
+    },
+    {
+      "path": "public/assets/gallery/site-top.webp",
+      "bytes": 388440,
+      "sha256": "f4b1ca90b88917fd6b1a835731a91d3d85645b62df2e7028df7a6124f2c24a59"
+    },
+    {
+      "path": "public/assets/icons/favicon.svg",
+      "bytes": 712,
+      "sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7"
+    },
+    {
+      "path": "public/assets/images/detail-carving.webp",
+      "bytes": 118930,
+      "sha256": "c8c6304de12689da91a8d965b097e88980088ad97b9927957d71b06ea916368b"
+    },
+    {
+      "path": "public/assets/images/hero.webp",
+      "bytes": 251276,
+      "sha256": "fa91f267aafcf7576260f706351ef277fd25555e55cc79638dadeae228bd9761"
+    },
+    {
+      "path": "public/assets/images/night.webp",
+      "bytes": 85408,
+      "sha256": "6cd8cdd371100d2cfdb56b9737964764cd7acf7b9b7d41046b693e1a0c3c9069"
+    },
+    {
+      "path": "public/assets/images/winter-detail.webp",
+      "bytes": 62394,
+      "sha256": "4854ea3b68c2c9f95aee1ce004fef5e5b34b1048791c42a149c84c33ee12f1c5"
+    },
+    {
+      "path": "public/assets/images/winter-facade.webp",
+      "bytes": 99000,
+      "sha256": "fe1e40432d08bc1b7e7776632f7c53eb7bb33623e1b6543ee450f0a89c6b8d59"
+    },
+    {
+      "path": "public/assets/model/house.obj",
+      "bytes": 14091133,
+      "sha256": "2a0363675a44fb0dbdfa62d36beac72bf89ee1ffd3c278fb4b98d6fe596a4ac1"
+    },
+    {
+      "path": "public/assets/og.png",
+      "bytes": 1231208,
+      "sha256": "506acf720e98fa5189b3d67c18494a8df191337c98c83c0ff9b898db9273325e"
+    },
+    {
+      "path": "public/assets/pointcloud/house-cloud.ply",
+      "bytes": 10138997,
+      "sha256": "128d60d0a31820ee09a95085c9fac64a473437f80504b8058fbb53d4b1252921"
+    },
+    {
+      "path": "public/assets/textures/house-texture.png",
+      "bytes": 3370483,
+      "sha256": "0da4e640371d5f3d3b90f01711eacd1fc5333ef3b96767f255ab48bf8f087d29"
+    },
+    {
+      "path": "public/assets/video/flight-orbit-poster.webp",
+      "bytes": 77900,
+      "sha256": "4dc56e50220939a0de98b56f9067837ce66a2fab1f7e00a83922d7f8dfbb128b"
+    },
+    {
+      "path": "public/assets/video/flight-orbit.mp4",
+      "bytes": 8420070,
+      "sha256": "6c1d6a8a8eb345d9b4d77bbc96c990c0bc66571019a12d48bf5d47c19020127c"
+    },
+    {
+      "path": "public/assets/video/flight-overview-poster.webp",
+      "bytes": 60638,
+      "sha256": "dd0cbd9f3e44bfb01f976c14b7276b7a2571f7a91f9db9458cb2426185b24b02"
+    },
+    {
+      "path": "public/assets/video/flight-overview.mp4",
+      "bytes": 4768407,
+      "sha256": "5a4135576298719ec489d6395505e85d7d72bd5b2441173ce355339fc44e810e"
+    },
+    {
+      "path": "source-assets/README.md",
+      "bytes": 1980,
+      "sha256": "0b89854c9c2d2352e982f46ba42d72d125c47a5935582d77c0ab24dac0141086"
+    },
+    {
+      "path": "source-assets/model/house-centered.blend",
+      "bytes": 5539827,
+      "sha256": "45a4bd7ad767360594f0c53075344891556b3d6cfa40d10a93797e25c135707c"
+    },
+    {
+      "path": "source-assets/photos/facade-back-original.jpg",
+      "bytes": 6348182,
+      "sha256": "c99d06948c0fe56f380178486b7968fab0872d063e4038162d570621eede55ef"
+    },
+    {
+      "path": "source-assets/photos/facade-front-original.jpg",
+      "bytes": 6471797,
+      "sha256": "064823ee408652d7cbaf39b78f7293b77d5f6befd2e4da9cdce7def2db39ac55"
+    },
+    {
+      "path": "source-assets/photos/facade-left-original.jpg",
+      "bytes": 9737087,
+      "sha256": "7e706960418bb51b97fcafc89a7d443e6dd2233fb3afc2dd1afa01eee0423534"
+    },
+    {
+      "path": "source-assets/photos/facade-right-original.jpg",
+      "bytes": 9993947,
+      "sha256": "59dfda6453c4bb7ee8b3d6ae2a6575df7bf072c5ef24d47b9b5486c0141ce81f"
+    },
+    {
+      "path": "source-assets/photos/site-top-original.jpg",
+      "bytes": 8213636,
+      "sha256": "0bba62b6aaf3d192e3b6e991d04adf8aca1acaac8e4c87e38a248fc1fe82e2fb"
+    },
+    {
+      "path": "source-assets/pointcloud/README.md",
+      "bytes": 1171,
+      "sha256": "0f3ae2c1fc2511419274fb2e68e46cfbc82e5acaf9fc2bbfb7d101fd246b0712"
+    },
+    {
+      "path": "source-assets/video/README.md",
+      "bytes": 1568,
+      "sha256": "e938d518a06db4c007f94fdfe5500f34dbfa9fb13b7bdf22757fae65ff1cd07c"
+    }
+  ]
+}
