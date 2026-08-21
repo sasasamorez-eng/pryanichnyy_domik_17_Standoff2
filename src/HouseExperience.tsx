@@ -866,44 +866,26 @@ function FlightVideoCard({
   src: string;
   poster: string;
 }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [playing, setPlaying] = useState(false);
-
-  const togglePlayback = async () => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.paused) await video.play();
-    else video.pause();
-  };
-
   return (
-    <article className={`flight-card reveal${playing ? " is-playing" : ""}`} data-cursor="view">
+    <article className="flight-card">
+      <div className="flight-card__topline" aria-hidden="true">
+        <span>FLIGHT / {number}</span>
+        <span>00:20 · 30 FPS</span>
+      </div>
       <div className="flight-card__media">
         <video
-          ref={videoRef}
           src={src}
           poster={poster}
           controls
           playsInline
           preload="metadata"
-          onPlay={() => setPlaying(true)}
-          onPause={() => setPlaying(false)}
-          onEnded={() => setPlaying(false)}
           aria-label={`${title}. ${description}`}
         />
-        <div className="flight-card__topline" aria-hidden="true"><span>FLIGHT / {number}</span><span>00:20 · 30 FPS</span></div>
-        {!playing && (
-          <button className="flight-card__play" type="button" onClick={togglePlayback} aria-label={`Воспроизвести: ${title}`}>
-            <Icon name="play" size={24} />
-          </button>
-        )}
       </div>
       <div className="flight-card__copy">
         <span>{number}</span>
         <div><h3>{title}</h3><p>{description}</p></div>
-        <button type="button" onClick={togglePlayback} aria-label={playing ? `Поставить на паузу: ${title}` : `Воспроизвести: ${title}`}>
-          <Icon name={playing ? "pause" : "play"} />
-        </button>
+        <span className="flight-card__native" aria-hidden="true"><Icon name="play" /></span>
       </div>
     </article>
   );
